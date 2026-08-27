@@ -1,0 +1,2300 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Future Scholars Ethiopia (FSE)</title>
+
+<meta name="description"
+content="Future Scholars Ethiopia (FSE) — Empowering students, building leaders, and creating a brighter future.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600;1,700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =====================================
+   COLORS
+===================================== */
+
+:root {
+    --navy: #071936;
+    --navy2: #0c2b59;
+    --blue: #2563eb;
+    --gold: #d4af37;
+    --gold-light: #f5c84b;
+    --white: #ffffff;
+    --cream: #fffaf0;
+    --text: #15233b;
+    --muted: #68758a;
+    --border: #e8edf5;
+    --shadow: 0 18px 50px rgba(7,25,54,.12);
+}
+
+
+/* =====================================
+   RESET
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    color: var(--text);
+    background: white;
+    line-height: 1.65;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1180px, 92%);
+    margin: auto;
+}
+
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(7,25,54,.97);
+
+    backdrop-filter: blur(15px);
+
+    border-bottom:
+        1px solid rgba(212,175,55,.25);
+}
+
+.nav-inner {
+    min-height: 82px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: white;
+}
+
+.brand-symbol {
+    width: 48px;
+    height: 48px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--gold-light),
+            var(--gold)
+        );
+
+    color: var(--navy);
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 21px;
+
+    font-weight: 800;
+
+    box-shadow:
+        0 8px 25px
+        rgba(212,175,55,.2);
+}
+
+.brand-text strong {
+    display: block;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 18px;
+}
+
+.brand-text span {
+    color: var(--gold-light);
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: #e9eef8;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition: .25s;
+}
+
+.nav-links a:hover {
+    color: var(--gold-light);
+}
+
+
+/* =====================================
+   HERO
+===================================== */
+
+.hero {
+    position: relative;
+
+    overflow: hidden;
+
+    min-height: 650px;
+
+    display: flex;
+
+    align-items: center;
+
+    background:
+
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(37,99,235,.35),
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 10% 85%,
+            rgba(212,175,55,.12),
+            transparent 28%
+        ),
+
+        linear-gradient(
+            135deg,
+            #06152f,
+            #0c2b59 60%,
+            #081a37
+        );
+
+    color: white;
+
+    padding: 100px 0;
+}
+
+
+/* Decorative circles */
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 520px;
+    height: 520px;
+
+    right: -200px;
+    top: -250px;
+
+    border:
+        1px solid
+        rgba(212,175,55,.2);
+
+    border-radius: 50%;
+}
+
+.hero::after {
+    content: "";
+
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    left: -160px;
+    bottom: -180px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.1);
+
+    border-radius: 50%;
+}
+
+.hero-content {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 900px;
+
+    margin: auto;
+
+    text-align: center;
+}
+
+
+/* Small FSE label */
+
+.hero-label {
+    display: inline-block;
+
+    color: var(--gold-light);
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    letter-spacing: 4px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 20px;
+}
+
+
+/* MAIN TITLE */
+
+.hero h1 {
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(55px, 9vw, 105px);
+
+    line-height: .98;
+
+    letter-spacing: -3px;
+
+    margin-bottom: 18px;
+}
+
+.hero h1 .fse {
+    color: var(--gold-light);
+}
+
+.hero h1 .name {
+    display: block;
+}
+
+
+/* SLOGAN */
+
+.slogan {
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(25px, 4vw, 39px);
+
+    font-style: italic;
+
+    font-weight: 600;
+
+    color: #f5f0df;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    max-width: 700px;
+
+    margin:
+        0 auto 32px;
+
+    color: #dbe5f5;
+
+    font-size: 18px;
+}
+
+
+/* Hero buttons */
+
+.hero-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 13px;
+
+    flex-wrap: wrap;
+}
+
+.btn {
+    border: none;
+
+    border-radius: 999px;
+
+    padding: 13px 23px;
+
+    font-family: inherit;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: .25s;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.btn:hover {
+    transform:
+        translateY(-3px);
+}
+
+.btn-gold {
+    background:
+        linear-gradient(
+            135deg,
+            var(--gold-light),
+            var(--gold)
+        );
+
+    color: var(--navy);
+
+    box-shadow:
+        0 10px 25px
+        rgba(212,175,55,.18);
+}
+
+.btn-outline {
+    border:
+        1px solid
+        rgba(255,255,255,.4);
+
+    color: white;
+
+    background:
+        rgba(255,255,255,.03);
+}
+
+.btn-outline:hover {
+    background:
+        rgba(255,255,255,.08);
+}
+
+
+/* =====================================
+   SECTION GENERAL
+===================================== */
+
+section {
+    padding: 90px 0;
+}
+
+.section-head {
+    text-align: center;
+
+    max-width: 760px;
+
+    margin:
+        0 auto 50px;
+}
+
+.section-kicker {
+    color: #b28b18;
+
+    text-transform: uppercase;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    font-weight: 800;
+
+    margin-bottom: 10px;
+}
+
+.section-head h2 {
+    font-family:
+        "Playfair Display",
+        serif;
+
+    color: var(--navy);
+
+    font-size:
+        clamp(35px, 5vw, 52px);
+
+    line-height: 1.1;
+
+    margin-bottom: 14px;
+}
+
+.section-head p {
+    color: var(--muted);
+
+    font-size: 16px;
+}
+
+
+/* =====================================
+   ABOUT
+===================================== */
+
+.about {
+    background:
+        linear-gradient(
+            180deg,
+            #ffffff,
+            #fffaf0
+        );
+}
+
+.about-content {
+    max-width: 900px;
+
+    margin: auto;
+
+    text-align: center;
+}
+
+.about-content h3 {
+    font-family:
+        "Playfair Display",
+        serif;
+
+    color: var(--navy);
+
+    font-size: 38px;
+
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #536174;
+
+    font-size: 17px;
+
+    margin-bottom: 18px;
+}
+
+.quote {
+    max-width: 720px;
+
+    margin:
+        30px auto 0;
+
+    padding: 22px 25px;
+
+    background: white;
+
+    border-left:
+        4px solid
+        var(--gold);
+
+    border-radius:
+        0 18px 18px 0;
+
+    box-shadow:
+        0 10px 30px
+        rgba(7,25,54,.06);
+
+    color: var(--navy);
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size: 25px;
+
+    font-style: italic;
+
+    font-weight: 600;
+}
+
+
+/* =====================================
+   WHY FSE
+===================================== */
+
+.pillars {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap: 20px;
+}
+
+.pillar {
+    padding: 30px;
+
+    border-radius: 24px;
+
+    border:
+        1px solid
+        var(--border);
+
+    background: white;
+
+    box-shadow:
+        0 10px 30px
+        rgba(7,25,54,.06);
+
+    transition: .3s;
+}
+
+.pillar:hover {
+    transform:
+        translateY(-7px);
+
+    box-shadow:
+        var(--shadow);
+}
+
+.icon {
+    width: 55px;
+    height: 55px;
+
+    border-radius: 17px;
+
+    display: grid;
+
+    place-items: center;
+
+    font-size: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eef4ff,
+            #fff4cf
+        );
+
+    margin-bottom: 18px;
+}
+
+.pillar h3 {
+    color: var(--navy);
+
+    font-size: 20px;
+
+    margin-bottom: 8px;
+}
+
+.pillar p {
+    color: var(--muted);
+
+    font-size: 14px;
+}
+
+
+/* =====================================
+   DEPARTMENTS
+===================================== */
+
+.departments {
+    background: #f6f8fc;
+}
+
+.dept-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap: 22px;
+}
+
+.dept {
+    background: white;
+
+    border-radius: 25px;
+
+    border:
+        1px solid
+        #e8edf5;
+
+    padding: 30px;
+
+    min-height: 260px;
+
+    box-shadow:
+        0 10px 35px
+        rgba(7,25,54,.06);
+
+    transition: .3s;
+}
+
+.dept:hover {
+    transform:
+        translateY(-7px);
+
+    box-shadow:
+        var(--shadow);
+}
+
+.dept-top {
+    display: flex;
+
+    align-items: center;
+
+    justify-content:
+        space-between;
+}
+
+.dept-icon {
+    width: 58px;
+    height: 58px;
+
+    border-radius: 18px;
+
+    display: grid;
+
+    place-items: center;
+
+    font-size: 27px;
+}
+
+.dept-number {
+    color: #9aa5b5;
+
+    font-size: 12px;
+
+    font-weight: 800;
+}
+
+.dept:nth-child(1)
+.dept-icon {
+    background: #e8f0ff;
+}
+
+.dept:nth-child(2)
+.dept-icon {
+    background: #eee8ff;
+}
+
+.dept:nth-child(3)
+.dept-icon {
+    background: #e6f8ff;
+}
+
+.dept:nth-child(4)
+.dept-icon {
+    background: #fff0df;
+}
+
+.dept:nth-child(5)
+.dept-icon {
+    background: #e8f8ed;
+}
+
+.dept:nth-child(6)
+.dept-icon {
+    background: #fff6d9;
+}
+
+.dept h3 {
+    color: var(--navy);
+
+    font-size: 20px;
+
+    line-height: 1.25;
+
+    margin:
+        20px 0 10px;
+}
+
+.dept p {
+    color: var(--muted);
+
+    font-size: 14px;
+}
+
+
+/* =====================================
+   SCHEDULE
+===================================== */
+
+.schedule {
+    background:
+        linear-gradient(
+            135deg,
+            #071936,
+            #0b2b59
+        );
+
+    color: white;
+}
+
+.schedule .section-head h2 {
+    color: white;
+}
+
+.schedule .section-head p {
+    color: #cbd7e8;
+}
+
+.schedule-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2,1fr);
+
+    gap: 15px;
+}
+
+.day {
+    display: grid;
+
+    grid-template-columns:
+        90px 1fr auto;
+
+    align-items: center;
+
+    gap: 17px;
+
+    background:
+        rgba(255,255,255,.07);
+
+    border:
+        1px solid
+        rgba(255,255,255,.12);
+
+    border-radius: 18px;
+
+    padding: 18px 20px;
+
+    transition: .25s;
+}
+
+.day:hover {
+    background:
+        rgba(255,255,255,.11);
+
+    transform:
+        translateY(-3px);
+}
+
+.day-name {
+    color: var(--gold-light);
+
+    font-weight: 900;
+
+    letter-spacing: 1px;
+}
+
+.day h3 {
+    font-size: 15px;
+}
+
+.day p {
+    color: #bfcce0;
+
+    font-size: 13px;
+}
+
+.time {
+    white-space: nowrap;
+
+    color: #f8d76d;
+
+    background:
+        rgba(212,175,55,.12);
+
+    border:
+        1px solid
+        rgba(212,175,55,.25);
+
+    padding:
+        7px 10px;
+
+    border-radius: 10px;
+
+    font-size: 12px;
+
+    font-weight: 800;
+}
+
+
+/* =====================================
+   MISSION
+===================================== */
+
+.mission-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap: 20px;
+}
+
+.mission-card {
+    padding: 32px;
+
+    border-radius: 24px;
+
+    background: white;
+
+    border:
+        1px solid
+        var(--border);
+
+    box-shadow:
+        0 12px 35px
+        rgba(7,25,54,.06);
+}
+
+.mission-card h3 {
+    font-family:
+        "Playfair Display",
+        serif;
+
+    color: var(--navy);
+
+    font-size: 28px;
+
+    margin-bottom: 12px;
+}
+
+.mission-card p {
+    color: var(--muted);
+
+    font-size: 14px;
+}
+
+.values {
+    display: flex;
+
+    gap: 9px;
+
+    flex-wrap: wrap;
+
+    margin-top: 20px;
+}
+
+.value {
+    background: #f7f9fc;
+
+    border:
+        1px solid
+        #e9edf4;
+
+    padding:
+        8px 12px;
+
+    border-radius: 999px;
+
+    font-size: 12px;
+
+    font-weight: 800;
+}
+
+
+/* =====================================
+   FINAL MESSAGE
+===================================== */
+
+.cta {
+    padding:
+        0 0 90px;
+}
+
+.cta-box {
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 32px;
+
+    padding: 60px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0a2350,
+            #123b78
+        );
+
+    color: white;
+
+    text-align: center;
+}
+
+.cta-box::before {
+    content: "✦";
+
+    position: absolute;
+
+    left: 35px;
+
+    top: -25px;
+
+    font-size: 150px;
+
+    color:
+        rgba(212,175,55,.08);
+}
+
+.cta-box::after {
+    content: "✦";
+
+    position: absolute;
+
+    right: 35px;
+
+    bottom: -55px;
+
+    font-size: 170px;
+
+    color:
+        rgba(212,175,55,.08);
+}
+
+.cta-box > * {
+    position: relative;
+
+    z-index: 2;
+}
+
+.cta-box h2 {
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(36px, 5vw, 52px);
+
+    margin-bottom: 10px;
+}
+
+.cta-slogan {
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-style: italic;
+
+    font-size: 27px;
+
+    color: var(--gold-light);
+
+    margin-bottom: 12px;
+}
+
+.cta-box p {
+    color: #d2dced;
+
+    max-width: 700px;
+
+    margin:
+        0 auto 25px;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background: #050f22;
+
+    color: #b9c6d9;
+
+    padding:
+        55px 0 25px;
+
+    border-top:
+        3px solid
+        var(--gold);
+}
+
+.footer-grid {
+    display: grid;
+
+    grid-template-columns:
+        1.3fr 1fr 1fr;
+
+    gap: 45px;
+}
+
+.footer-brand {
+    color: white;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 24px;
+
+    margin-bottom: 10px;
+}
+
+.footer h4 {
+    color: white;
+
+    margin-bottom: 14px;
+}
+
+.footer a {
+    display: block;
+
+    font-size: 14px;
+
+    margin: 8px 0;
+
+    color: #b9c6d9;
+
+    transition: .2s;
+}
+
+.footer a:hover {
+    color: var(--gold-light);
+}
+
+.socials {
+    display: flex;
+
+    gap: 9px;
+
+    margin-top: 17px;
+}
+
+.social {
+    width: 39px;
+    height: 39px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.15);
+
+    border-radius: 12px;
+
+    display: grid !important;
+
+    place-items: center;
+
+    font-weight: 800;
+
+    transition: .25s;
+}
+
+.social:hover {
+    color: var(--gold-light);
+
+    border-color:
+        var(--gold-light);
+
+    transform:
+        translateY(-3px);
+}
+
+.copyright {
+    border-top:
+        1px solid
+        rgba(255,255,255,.1);
+
+    margin-top: 35px;
+
+    padding-top: 20px;
+
+    font-size: 12px;
+
+    text-align: center;
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media(max-width:900px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .pillars,
+    .dept-grid,
+    .mission-grid {
+        grid-template-columns:
+            repeat(2,1fr);
+    }
+
+    .schedule-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns:
+            1fr 1fr;
+    }
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media(max-width:600px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        min-height: 600px;
+
+        padding:
+            75px 0;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+
+        letter-spacing: -2px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .pillars,
+    .dept-grid,
+    .mission-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .day {
+        grid-template-columns:
+            65px 1fr;
+    }
+
+    .time {
+        grid-column: 2;
+
+        justify-self: start;
+    }
+
+    .cta-box {
+        padding:
+            45px 25px;
+    }
+
+    .brand-text strong {
+        font-size: 15px;
+    }
+
+    .brand-text span {
+        font-size: 8px;
+    }
+
+    .brand-symbol {
+        width: 43px;
+        height: 43px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- =====================================
+     NAVIGATION
+===================================== -->
+
+<nav class="navbar">
+
+<div class="container nav-inner">
+
+<a class="brand" href="#home">
+
+<div class="brand-symbol">
+FSE
+</div>
+
+<div class="brand-text">
+
+<strong>
+Future Scholars Ethiopia
+</strong>
+
+<span>
+EMPOWERING MINDS
+</span>
+
+</div>
+
+</a>
+
+<div class="nav-links">
+
+<a href="#about">
+About
+</a>
+
+<a href="#why-fse">
+Why FSE
+</a>
+
+<a href="#departments">
+Departments
+</a>
+
+<a href="#schedule">
+Schedule
+</a>
+
+<a href="#mission">
+Mission
+</a>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- =====================================
+     HERO
+===================================== -->
+
+<main>
+
+<section
+class="hero"
+id="home">
+
+<div class="container">
+
+<div class="hero-content">
+
+<div class="hero-label">
+FSE • FUTURE SCHOLARS ETHIOPIA
+</div>
+
+<h1>
+
+<span class="fse">
+FSE
+</span>
+
+<span class="name">
+Future Scholars Ethiopia
+</span>
+
+</h1>
+
+<div class="slogan">
+
+“Empowering Students. Building Leaders. Creating a Brighter Future.”
+
+</div>
+
+<p class="hero-description">
+
+A student-focused community dedicated
+to education, mentorship, leadership,
+innovation, STEM, and global opportunities
+for Ethiopian students.
+
+</p>
+
+<div class="hero-buttons">
+
+<a
+class="btn btn-gold"
+href="#about">
+
+Discover FSE ↓
+
+</a>
+
+<a
+class="btn btn-outline"
+href="#departments">
+
+Explore Departments
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================================
+     ABOUT
+===================================== -->
+
+<section
+class="about"
+id="about">
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="section-kicker">
+Who We Are
+</div>
+
+<h2>
+Future Scholars Ethiopia
+</h2>
+
+<p>
+Learn about the community behind FSE.
+</p>
+
+</div>
+
+<div class="about-content">
+
+<h3>
+Education should open doors, not close them.
+</h3>
+
+<p>
+
+Future Scholars Ethiopia (FSE) is a
+student-focused initiative created to
+help Ethiopian students discover
+opportunities, develop valuable skills,
+connect with mentors, and prepare for
+their academic and professional futures.
+
+</p>
+
+<p>
+
+FSE brings together students who are
+interested in learning, leadership,
+technology, science, business,
+innovation, global opportunities,
+and personal development.
+
+</p>
+
+<p>
+
+The goal is simple: create a community
+where students can learn from one
+another, discover opportunities, and
+grow into capable future leaders.
+
+</p>
+
+<div class="quote">
+
+“Learn with purpose. Grow with confidence.
+Lead with impact.”
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================================
+     WHY FSE
+===================================== -->
+
+<section id="why-fse">
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="section-kicker">
+Why FSE?
+</div>
+
+<h2>
+More Than Certificates
+</h2>
+
+<p>
+
+FSE focuses on learning, growth,
+connection, leadership, and impact.
+
+</p>
+
+</div>
+
+<div class="pillars">
+
+<div class="pillar">
+
+<div class="icon">
+🎓
+</div>
+
+<h3>
+Education
+</h3>
+
+<p>
+
+Learning sessions, educational
+resources, academic guidance,
+scholarship awareness, and preparation
+for future opportunities.
+
+</p>
+
+</div>
+
+<div class="pillar">
+
+<div class="icon">
+🤝
+</div>
+
+<h3>
+Mentorship
+</h3>
+
+<p>
+
+Opportunities to learn from mentors,
+student leaders, and people with
+different experiences and knowledge.
+
+</p>
+
+</div>
+
+<div class="pillar">
+
+<div class="icon">
+🌍
+</div>
+
+<h3>
+Global Opportunities
+</h3>
+
+<p>
+
+Explore scholarships, universities,
+international opportunities, global
+skills, and experiences beyond the
+classroom.
+
+</p>
+
+</div>
+
+<div class="pillar">
+
+<div class="icon">
+💡
+</div>
+
+<h3>
+Innovation
+</h3>
+
+<p>
+
+Develop creative thinking through
+technology, artificial intelligence,
+entrepreneurship, research, and
+problem-solving.
+
+</p>
+
+</div>
+
+<div class="pillar">
+
+<div class="icon">
+⭐
+</div>
+
+<h3>
+Leadership
+</h3>
+
+<p>
+
+Build communication, teamwork,
+confidence, responsibility,
+critical thinking, and leadership
+abilities.
+
+</p>
+
+</div>
+
+<div class="pillar">
+
+<div class="icon">
+🇪🇹
+</div>
+
+<h3>
+Community
+</h3>
+
+<p>
+
+A supportive environment where
+Ethiopian students can connect,
+share knowledge, and grow together.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================================
+     DEPARTMENTS
+===================================== -->
+
+<section
+class="departments"
+id="departments">
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="section-kicker">
+Explore FSE
+</div>
+
+<h2>
+Six Departments. One Community.
+</h2>
+
+<p>
+
+Different interests. Different skills.
+One community working toward a
+brighter future.
+
+</p>
+
+</div>
+
+<div class="dept-grid">
+
+<article class="dept">
+
+<div class="dept-top">
+
+<div class="dept-icon">
+🎓
+</div>
+
+<div class="dept-number">
+01
+</div>
+
+</div>
+
+<h3>
+Scholarship & University Mentorship
+</h3>
+
+<p>
+
+Scholarships, university research,
+applications, essays, academic profiles,
+and studying abroad.
+
+</p>
+
+</article>
+
+<article class="dept">
+
+<div class="dept-top">
+
+<div class="dept-icon">
+🌍
+</div>
+
+<div class="dept-number">
+02
+</div>
+
+</div>
+
+<h3>
+Global Skills & Diplomacy
+</h3>
+
+<p>
+
+Diplomacy, international relations,
+communication, global citizenship,
+negotiation, and public speaking.
+
+</p>
+
+</article>
+
+<article class="dept">
+
+<div class="dept-top">
+
+<div class="dept-icon">
+🔬
+</div>
+
+<div class="dept-number">
+03
+</div>
+
+</div>
+
+<h3>
+STEM & Future Technology
+</h3>
+
+<p>
+
+Artificial intelligence, computer science,
+mathematics, engineering, robotics,
+research, and emerging technologies.
+
+</p>
+
+</article>
+
+<article class="dept">
+
+<div class="dept-top">
+
+<div class="dept-icon">
+💼
+</div>
+
+<div class="dept-number">
+04
+</div>
+
+</div>
+
+<h3>
+Business & Innovation
+</h3>
+
+<p>
+
+Entrepreneurship, business fundamentals,
+innovation, problem-solving, financial
+awareness, and startup thinking.
+
+</p>
+
+</article>
+
+<article class="dept">
+
+<div class="dept-top">
+
+<div class="dept-icon">
+🚀
+</div>
+
+<div class="dept-number">
+05
+</div>
+
+</div>
+
+<h3>
+Motivation & Leadership Development
+</h3>
+
+<p>
+
+Leadership, communication, confidence,
+discipline, critical thinking, goal setting,
+and teamwork.
+
+</p>
+
+</article>
+
+<article class="dept">
+
+<div class="dept-top">
+
+<div class="dept-icon">
+🔭
+</div>
+
+<div class="dept-number">
+06
+</div>
+
+</div>
+
+<h3>
+Astronomy
+</h3>
+
+<p>
+
+Astronomy, space science, physics,
+scientific discovery, research, and
+our place in the universe.
+
+</p>
+
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================================
+     WEEKLY SCHEDULE
+===================================== -->
+
+<section
+class="schedule"
+id="schedule">
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="section-kicker">
+FSE Live Sessions
+</div>
+
+<h2>
+Future Weekly Scholars
+</h2>
+
+<p>
+
+LEARN • GROW • LEAD <br>
+TOGETHER, EVERY WEEK.
+
+</p>
+
+</div>
+
+<div class="schedule-grid">
+
+<div class="day">
+
+<div class="day-name">
+MON
+</div>
+
+<div>
+
+<h3>
+Scholarship & University Mentorship
+</h3>
+
+<p>
+FSE Live Session
+</p>
+
+</div>
+
+<div class="time">
+2:00 – 3:00 PM
+</div>
+
+</div>
+
+<div class="day">
+
+<div class="day-name">
+TUE
+</div>
+
+<div>
+
+<h3>
+Global Skills & Diplomacy
+</h3>
+
+<p>
+FSE Live Session
+</p>
+
+</div>
+
+<div class="time">
+2:00 – 3:00 PM
+</div>
+
+</div>
+
+<div class="day">
+
+<div class="day-name">
+WED
+</div>
+
+<div>
+
+<h3>
+Free for now
+</h3>
+
+<p>
+Stay tuned for updates!
+</p>
+
+</div>
+
+<div class="time">
+—
+</div>
+
+</div>
+
+<div class="day">
+
+<div class="day-name">
+THU
+</div>
+
+<div>
+
+<h3>
+STEM & Future Technology
+</h3>
+
+<p>
+FSE Live Session
+</p>
+
+</div>
+
+<div class="time">
+2:00 – 3:00 PM
+</div>
+
+</div>
+
+<div class="day">
+
+<div class="day-name">
+FRI
+</div>
+
+<div>
+
+<h3>
+Business & Innovation
+</h3>
+
+<p>
+FSE Live Session
+</p>
+
+</div>
+
+<div class="time">
+2:00 – 3:00 PM
+</div>
+
+</div>
+
+<div class="day">
+
+<div class="day-name">
+SAT
+</div>
+
+<div>
+
+<h3>
+Motivation & Leadership Development
+</h3>
+
+<p>
+FSE Live Session
+</p>
+
+</div>
+
+<div class="time">
+1:00 – 2:00 PM
+</div>
+
+</div>
+
+<div class="day">
+
+<div class="day-name">
+SUN
+</div>
+
+<div>
+
+<h3>
+Astronomy
+</h3>
+
+<p>
+FSE Live Session
+</p>
+
+</div>
+
+<div class="time">
+2:00 – 3:00 PM
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================================
+     MISSION
+===================================== -->
+
+<section id="mission">
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="section-kicker">
+Our Foundation
+</div>
+
+<h2>
+Mission, Vision & Values
+</h2>
+
+<p>
+
+The principles that guide
+Future Scholars Ethiopia.
+
+</p>
+
+</div>
+
+<div class="mission-grid">
+
+<div class="mission-card">
+
+<h3>
+Our Mission
+</h3>
+
+<p>
+
+To empower Ethiopian students through
+quality education, mentorship,
+leadership development, skills,
+and access to global opportunities.
+
+</p>
+
+</div>
+
+<div class="mission-card">
+
+<h3>
+Our Vision
+</h3>
+
+<p>
+
+A generation of educated, confident,
+innovative, and responsible leaders
+building a better Ethiopia and
+contributing to a better world.
+
+</p>
+
+</div>
+
+<div class="mission-card">
+
+<h3>
+Our Values
+</h3>
+
+<p>
+
+We believe in learning with purpose,
+working together, supporting one
+another, and creating meaningful
+impact.
+
+</p>
+
+<div class="values">
+
+<span class="value">
+Integrity
+</span>
+
+<span class="value">
+Excellence
+</span>
+
+<span class="value">
+Collaboration
+</span>
+
+<span class="value">
+Innovation
+</span>
+
+<span class="value">
+Impact
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================================
+     FINAL MESSAGE
+===================================== -->
+
+<section class="cta">
+
+<div class="container">
+
+<div class="cta-box">
+
+<div class="section-kicker">
+THE FUTURE STARTS WITH US
+</div>
+
+<h2>
+Future Scholars Ethiopia
+</h2>
+
+<div class="cta-slogan">
+Empowering Students. Building Leaders.
+</div>
+
+<p>
+
+A community for Ethiopian students
+who want to learn, grow, lead, innovate,
+and create positive change.
+
+</p>
+
+<a
+class="btn btn-gold"
+href="#home">
+
+Back to Top ↑
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer>
+
+<div class="container footer-grid">
+
+<div>
+
+<div class="footer-brand">
+Future Scholars Ethiopia (FSE)
+</div>
+
+<p>
+
+Empowering Ethiopian students through
+education, leadership, innovation,
+STEM, mentorship, and global opportunities.
+
+</p>
+
+<div class="socials">
+
+<a
+class="social"
+href="https://youtube.com/@futurescholarsethiopia"
+target="_blank"
+rel="noopener noreferrer">
+
+▶
+
+</a>
+
+<a
+class="social"
+href="https://www.tiktok.com/@futurescholarsethiopia"
+target="_blank"
+rel="noopener noreferrer">
+
+♪
+
+</a>
+
+<a
+class="social"
+href="https://www.instagram.com/futurescholarsethiopia"
+target="_blank"
+rel="noopener noreferrer">
+
+◎
+
+</a>
+
+<a
+class="social"
+href="https://www.linkedin.com/company/future-scholars-ethiopia/"
+target="_blank"
+rel="noopener noreferrer">
+
+in
+
+</a>
+
+</div>
+
+</div>
+
+<div>
+
+<h4>
+Explore
+</h4>
+
+<a href="#about">
+About FSE
+</a>
+
+<a href="#why-fse">
+Why FSE
+</a>
+
+<a href="#departments">
+Departments
+</a>
+
+<a href="#schedule">
+Weekly Schedule
+</a>
+
+<a href="#mission">
+Mission & Values
+</a>
+
+</div>
+
+<div>
+
+<h4>
+FSE
+</h4>
+
+<a href="#home">
+Home
+</a>
+
+<a href="#about">
+Who We Are
+</a>
+
+<a href="#departments">
+Our Departments
+</a>
+
+<a href="#mission">
+Our Foundation
+</a>
+
+</div>
+
+</div>
+
+<div class="container copyright">
+
+© 2026 Future Scholars Ethiopia (FSE)
+
+•
+
+Empowering Students.
+Building Leaders.
+Creating a Brighter Future.
+
+</div>
+
+</footer>
+
+</body>
+</html>
